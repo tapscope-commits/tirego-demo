@@ -1,7 +1,7 @@
 /* TIRE GO service worker — учебный прототип.
  * Кэширует только публичные статические ресурсы этого приложения (same-origin GET).
  * Пользовательские данные хранятся в localStorage и в кэш не попадают. */
-const VERSION = 'v1.6.0';
+const VERSION = 'v1.7.0';
 const PREFIX = 'tirego-';
 const CACHE = `${PREFIX}${VERSION}`;
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon.svg'];
