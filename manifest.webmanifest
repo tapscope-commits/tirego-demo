@@ -1,14 +1,14 @@
 {
-  "name": "TIRE GO — учебный прототип маркетплейса шин",
-  "short_name": "TIRE GO",
+  "name": "TireGo — учебный прототип маркетплейса шин",
+  "short_name": "TireGo",
   "description": "DEMO: покупка шин со склада с доставкой на шиномонтаж (Алматы). Учебный прототип.",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f4f6f8",
-  "theme_color": "#1d2228",
+  "background_color": "#F5F6F8",
+  "theme_color": "#171F2B",
   "icons": [
     {
       "src": "icons/icon-192.png",
@@ -27,11 +27,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "icons/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
     }
   ],
   "id": "./",
