@@ -1,0 +1,75 @@
+{
+  "name": "TireGo — учебный прототип маркетплейса шин",
+  "short_name": "TireGo",
+  "description": "DEMO: покупка шин со склада с доставкой на шиномонтаж (Алматы). Учебный прототип.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F9FD",
+  "theme_color": "#0874C4",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./",
+  "display_override": [
+    "standalone"
+  ],
+  "categories": [
+    "shopping",
+    "auto"
+  ],
+  "shortcuts": [
+    {
+      "name": "Каталог шин",
+      "short_name": "Каталог",
+      "url": "./#/catalog",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Шиномонтаж рядом",
+      "short_name": "Карта",
+      "url": "./#/map",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Мои заказы",
+      "short_name": "Заказы",
+      "url": "./#/orders",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
